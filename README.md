@@ -11,23 +11,29 @@ https://github.com/y0natan10/unit8_lab1
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
+I included all the files that originated with the start of this lab
 
--
 
 ## What was the purpose of this commit?
--
-
+The purpose of this commit was to check 2 things.
+1. that the VCS is functional
+2. that the workspace has a starting point where all the files are how they are 'supposed' to be
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+the first test in testGrades and the second test in testEdges
+
 
 ## What was the issue in the code?
--
+Exceeds and Meets were in the wrong order
+The second issue was using > instead of >=
+the test case expects 90 to be Exceeds, so Exceeds needs >= 90, not just > 90
 
 ## What change did you make to fix it?
+Reordered Exceeds and Meets to be correct
+change > to be >= when applicable
 -
 
 ## How did the tests help guide your fix?
