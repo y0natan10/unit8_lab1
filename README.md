@@ -37,23 +37,26 @@ change > to be >= when applicable
 -
 
 ## How did the tests help guide your fix?
--
+By reading the tests i was able to identify that a >= was needed instead of just >
 
 ---
 
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+all tests are failing critically
+
 
 ## What was the issue in the code?
--
+the first issue is using <= when navigating an array such that it causes an out of bounds exception
+the second issue is starting the sum at 1 instead of 0
 
 ## What change did you make to fix it?
--
+changed the <= to be <
+changed sum to start at 0
 
 ## How did the tests help guide your fix?
--
+the tests did not directly help aside from the wall of red when they failed 
 
 ---
 
