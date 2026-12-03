@@ -63,16 +63,17 @@ the tests did not directly help aside from the wall of red when they failed
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+only the middle test with parameters (5,1)
 
 ## What was the issue in the code?
--
+the code itself is fine, it simply doesn't handle the case of the first number being bigger than the second
 
 ## What change did you make to fix it?
--
+basic logic at the start to swap the variables's values if the first is bigger than the second
 
 ## How did the tests help guide your fix?
--
+by seeing that the 'start' value was already past the 'end' value through looking at the test case,
+i was instantly able to figure out the issue
 
 ---
 
