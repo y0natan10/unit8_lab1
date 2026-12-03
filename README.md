@@ -80,26 +80,42 @@ i was instantly able to figure out the issue
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+the easiest to fix were the issues in sumEvenNumbers.
+I didn't need to look at the test cases to understand what was wrong. 
+By simply seeing the sum initialized to 1 instead of 0,
+and by seeing the <= instead of < when traversing through an array,
+it was very straightforward and clear what needed to be fixed. 
+if there were any failed tests past that, then the test cases would have been needed.
+
 
 ## Which task was the most difficult? Why?
--
+task 1 was the most difficult since zybooks simply lists the order as Exceeds, Meets, Does Not Meet.
+This does not specify the values or conditions for what is needed to pass the test cases.
 
 ## How did Git help you track your progress through the debugging process?
--
+It didn't. The length of these changes was so short that they all should have just been one slightly larger commit.
+Doing multiple commits allows a teacher to verify that a student followed and read the instructions
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+It is important ot make small frequent commits when debugging code when the changes being made have massive impacts on the project as a whole.
+Since any one change might be what completely breaks a system and it's important to be able to target and fixed whichever change broke the system.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+I learned a new way to test my own project in task 3
+reversing parameters is a very effective way to render a seemingly solid method completely useless
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+I completed all the questions listed above
+A final run through of all the tests
+Copying this page in to reflection.md since i don't like leaving questions blank
 
 ## Why is it useful to document your work after completing a programming task?
--
+depending on the scenario, it is useful to document your work in order to prove that 
+1. you spent time on it
+2. you are the one who did the work, not someone else
+3. for more complicated projects, the current code being produced might make sense now,
+but later down the line when it's time to refactor, having undocumented code is a nightmare.
